@@ -1,0 +1,6 @@
+{
+  "name": "AL-Kareem",
+  "description": "AL-Kareem Electronics, Bikes & Home Appliances Store with Online Installment (Kist) Management System and Advisory AI Assistants",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

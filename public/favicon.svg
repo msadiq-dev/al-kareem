@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AL-Sadie">
+  <rect width="64" height="64" rx="14" fill="#0B6E4F" />
+  <rect x="4" y="4" width="56" height="56" rx="11" fill="none" stroke="#F2A900" stroke-width="2" stroke-opacity="0.7" />
+  <path
+    d="M32 15c-7.2 0-12 3.8-12 9.4 0 5.5 4.4 8 11.4 9.6 5 1.1 7.2 2.4 7.2 4.9 0 2.8-2.8 4.7-7 4.7-4.3 0-7.7-1.6-10.1-4.3l-3.8 4.4C21 47.4 26 49.5 31.6 49.5c8.1 0 13.4-4.2 13.4-10.3 0-5.7-4.1-8.4-11.5-10-4.9-1.1-7-2.2-7-4.6 0-2.4 2.4-4 5.8-4 3.4 0 6.4 1.2 8.7 3.2l3.4-4.4C41.3 16.6 37 15 32 15z"
+    fill="#FFFFFF"
+  />
+</svg>

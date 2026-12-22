@@ -1,0 +1,12 @@
+node_modules
+.next
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+.alkareem-runtime-store.json
+*.log
+.aistudio
+tmp
+coverage
